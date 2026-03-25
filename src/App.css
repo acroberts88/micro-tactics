@@ -1,0 +1,53 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 1.6rem;
+  margin-bottom: 4px;
+  letter-spacing: 2px;
+  color: #e0c097;
+}
+
+.status {
+  font-size: 1rem;
+  margin-bottom: 12px;
+  min-height: 1.4em;
+  color: #aaa;
+}
+
+.controls {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+}
+
+.controls button {
+  padding: 8px 20px;
+  border: 1px solid #e0c097;
+  background: transparent;
+  color: #e0c097;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.controls button:hover {
+  background: #e0c097;
+  color: #1a1a2e;
+}
+
+.rules {
+  margin-top: 20px;
+  max-width: 500px;
+  font-size: 0.8rem;
+  color: #666;
+  text-align: center;
+  line-height: 1.5;
+}

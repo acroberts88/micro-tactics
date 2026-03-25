@@ -1,0 +1,9 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(6, 80px);
+  grid-template-rows: repeat(6, 80px);
+  gap: 0;
+  border: 3px solid #e0c097;
+  border-radius: 4px;
+  box-shadow: 0 0 40px rgba(224, 192, 151, 0.15);
+}

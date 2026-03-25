@@ -1,0 +1,19 @@
+.info-panel {
+  margin-top: 16px;
+  display: flex;
+  gap: 24px;
+  font-size: 0.85rem;
+  color: #888;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.info-icon {
+  font-size: 1.3rem;
+}
